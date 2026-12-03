@@ -35,7 +35,7 @@ restaurant-menu/
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/your-repository-name.git
+   git clone https://github.com/abdirahmannur-dev/GomyCode-HTML-Project.git
    ```
 2. Open the project folder in VS Code.
 3. Open `index.html` in your browser, or right-click it and choose **Open with Live Server**.
